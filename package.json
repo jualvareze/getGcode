@@ -1,0 +1,16 @@
+{
+  "name": "meli-get-gcode",
+  "version": "1.0.0",
+  "description": "Proyecto mínimo en Vercel para recibir el code de OAuth de la API de MercadoLibre.",
+  "scripts": {
+    "start": "node api/meli-callback-local.js"
+  },
+  "keywords": [
+    "mercadolibre",
+    "oauth",
+    "vercel",
+    "redirect-uri"
+  ],
+  "author": "",
+  "license": "MIT"
+}
